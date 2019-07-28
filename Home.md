@@ -116,7 +116,7 @@
 
 [Наверх](#main)
 ***
-* <a name="creeps"></a> CREEPS / КРИПЫ. <a href="url"><img src="https://raw.githubusercontent.com/blazzer-band/Warriors-vs-Creeps/master/models/monster.png" height="230" width="170" align="right"></a>Крипы являются противниками нашим игрокам, у которых первостепенной целью является уничтожение Бомбы. Для всех крипов характерно:
+* <a name="creeps"></a> CREEPS / КРИПЫ. <a href="url"><img src="https://raw.githubusercontent.com/blazzer-band/Warriors-vs-Creeps/master/src/models/monster.png" height="230" width="170" align="right"></a>Крипы являются противниками нашим игрокам, у которых первостепенной целью является уничтожение Бомбы. Для всех крипов характерно:
 1. Крипы никогда не могут переместиться на занятую клетку или за пределы игрового поля;
 2. Крипы не могут толкать Воинов, Бомбу или других Крипов;
 3. Крипы наносят повреждения посредством Карт повреждений, вытягиваемых из Колоды повреждений (случайно); 
