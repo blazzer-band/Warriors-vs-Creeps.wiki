@@ -51,7 +51,7 @@
 
 [Наверх](#main)
 ***
-* <a name = "bomb"></a> **_BOMB / БОМБА_**. ![bomb-example](https://raw.githubusercontent.com/blazzer-band/Warriors-vs-Creeps/master/models/tmp%20files/naval_mine.png)
+* <a name = "bomb"></a> **_BOMB / БОМБА_**. ![bomb-example](https://raw.githubusercontent.com/blazzer-band/Warriors-vs-Creeps/master/src/models/tmp%20files/naval_mine.png)
 
 Бомба является целью в некоторых миссиях. Механика бомбы идентична механике Воина, то есть:
 1. Её можно толкать и тащить;
